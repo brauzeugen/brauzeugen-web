@@ -1,8 +1,3 @@
-@import "variables";
-@import "bootstrap";
-@import "fonts";
-@import "show";
-
 body {
   font-family: PfefferMediaeval, 'Open Sans', sans-serif;
   text-align: justify;

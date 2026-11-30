@@ -1,0 +1,95 @@
+/* Applies our former Bootstrap Sass variables on top of the stock bootstrap.min.css. */
+
+:root {
+  --primary: #ff5722;
+  --danger: #ff4136;
+}
+
+body {
+  font-size: 1.2rem;
+  background-color: #fffdf5;
+}
+
+a {
+  color: #ff5722;
+}
+
+a:hover {
+  color: #d53300;
+}
+
+h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6 {
+  margin-bottom: 1.5rem;
+}
+
+h1, .h1 { font-size: 3rem; }
+h2, .h2 { font-size: 2.4rem; }
+h3, .h3 { font-size: 2.1rem; }
+h4, .h4 { font-size: 1.8rem; }
+h5, .h5 { font-size: 1.5rem; }
+h6, .h6 { font-size: 1.2rem; }
+
+hr {
+  margin-top: 3rem;
+  margin-bottom: 3rem;
+}
+
+.table {
+  margin-bottom: 3rem;
+}
+
+.btn {
+  font-size: 1.2rem;
+}
+
+.btn:focus, .btn.focus {
+  box-shadow: 0 0 0 0.2rem rgba(255, 87, 34, 0.25);
+}
+
+.btn-primary,
+.btn-primary.disabled,
+.btn-primary:disabled {
+  background-color: #ff5722;
+  border-color: #ff5722;
+}
+
+.btn-primary:hover {
+  background-color: #fb3c00;
+  border-color: #ee3900;
+}
+
+.btn-primary:focus, .btn-primary.focus {
+  background-color: #fb3c00;
+  border-color: #ee3900;
+  box-shadow: 0 0 0 0.2rem rgba(255, 112, 67, 0.5);
+}
+
+.btn-primary:not(:disabled):not(.disabled):active,
+.btn-primary:not(:disabled):not(.disabled).active,
+.show > .btn-primary.dropdown-toggle {
+  background-color: #ee3900;
+  border-color: #e13600;
+}
+
+.btn-primary:not(:disabled):not(.disabled):active:focus,
+.btn-primary:not(:disabled):not(.disabled).active:focus,
+.show > .btn-primary.dropdown-toggle:focus {
+  box-shadow: 0 0 0 0.2rem rgba(255, 112, 67, 0.5);
+}
+
+.form-control {
+  font-size: 1.2rem;
+}
+
+.form-control:focus {
+  border-color: #ffb8a2;
+  box-shadow: 0 0 0 0.2rem rgba(255, 87, 34, 0.25);
+}
+
+@media (min-width: 992px) {
+  .container { max-width: 720px; }
+}
+
+@media (min-width: 1200px) {
+  .container { max-width: 720px; }
+}
