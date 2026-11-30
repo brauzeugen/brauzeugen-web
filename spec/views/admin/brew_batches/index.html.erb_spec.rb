@@ -7,7 +7,7 @@ RSpec.describe "admin/brew_batches/index", type: :view do
 
   it "renders a list of brew_batches" do
     render
-    assert_select "tr>td", text: "Bier 1".to_s, count: 1
-    assert_select "tr>td", text: "Bier 2".to_s, count: 1
+    assert_select "tr>td", text: "Bier 1", count: 1
+    assert_select "tr>td", text: "Bier 2", count: 1
   end
 end
